@@ -54,16 +54,14 @@ python -m pip install -r requirements.txt
 
 | Parameter | Description |
 |---|---|
-| `verbose=True` (default) | Automatically prints all results. |
-| `verbose=False` | Suppresses automatic printing. |
-| `return_summary=False` (default) | Returns only the fitted model. |
+| `verbose=True` (default) | Automatically prints results. |
+| `verbose=False` | Suppresses printing without affecting returned values. |
+| `return_summary=False` (default, `fit_ols` only) | Returns only the fitted model. |
 | `return_summary=True` | Returns the fitted model and summary dictionaries. |
 
 > **Note:** Jupyter automatically displays the last unassigned expression in a cell. Assign the result to a variable or append `;` to suppress this display. This does not suppress the function's own `print()` statements.
 
-- Templates use `verbose=True` where supported. Changing it to `False` does not affect the returned values.
-- `return_summary` is exclusive to `fit_ols()` in Chapter 9.
-- The templates list dictionary keys below each applicable call. Use the variable name and key shown, such as `test["p-value"]`. For nested dictionaries, replace `term` with a coefficient name, such as `"Intercept"`.
+To assign individual results to variables, use the dictionary keys listed in the templates, e.g. `p_value = test["p-value"]`.
 
 ## Final remarks
 
