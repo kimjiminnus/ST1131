@@ -1,5 +1,10 @@
 # ST1131 Topic 9 · Linear regression
 
+> [!IMPORTANT]
+> - `predict_mean()` gives a confidence interval for the **mean response**. It does not give a prediction interval for an individual observation.
+> - If you transform the response, predictions and confidence limits stay on the transformed scale.
+> - For `cooks_distance()`, keep each observation’s original unique index. You can reorder rows after fitting, but avoid `reset_index(drop=True)` after sorting or filtering.
+
 | Task | Function |
 |---|---|
 | Fit a model by ordinary least squares (OLS) | `fit_ols` |

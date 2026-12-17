@@ -1,5 +1,10 @@
 # ST1131 Topic 8 · Hypothesis testing
 
+> [!IMPORTANT]
+> - Both independent and paired t-tests **MUST** use the sample order stated in your hypotheses. For μ₁ − μ₂, pass group 1 as `sample_1` and group 2 as `sample_2`.
+> - For paired samples, keep each pair in the same position in both samples. The function calculates `sample_1 - sample_2` for each pair.
+> - `one_sample_t_test_from_stats()` always returns a two-sided confidence interval, even for a one-sided test.
+
 | Test | Function |
 |---|---|
 | Population proportion p | `one_proportion_z_test` |
