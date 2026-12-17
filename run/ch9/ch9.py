@@ -25,6 +25,15 @@ from ch9_linear_regression import (
 
 # fit_ols: Fit a least squares regression. Use a list of names even for one predictor
 """
+# VERBOSE
+model, coefficients, residuals, statistics = fit_ols(
+    predictors=[],
+    response=,
+    data=,
+    verbose=True,
+    return_summary=True
+)
+
 # NO VERBOSE
 model, coefficients, residuals, statistics = fit_ols(
     predictors=[],
@@ -52,15 +61,6 @@ print(
     f"f_value = {statistics['f_value']}",
     f"f_pvalue = {statistics['f_pvalue']}"
 )
-
-# VERBOSE
-model, coefficients, residuals, statistics = fit_ols(
-    predictors=[],
-    response=,
-    data=,
-    verbose=True,
-    return_summary=True
-)
 """
 
 
@@ -87,6 +87,13 @@ print(predictions.to_string())
 
 # overall_f_test: F-test for overall model significance
 """
+# VERBOSE
+test = overall_f_test(
+    model=,
+    verbose=True,
+    return_dic=True
+)
+
 # NO VERBOSE
 test = overall_f_test(
     model=,
@@ -99,18 +106,19 @@ print(
     f"df2 = {test['df2']}",
     f"f_pvalue = {test['f_pvalue']}"
 )
-
-# VERBOSE
-test = overall_f_test(
-    model=,
-    verbose=True,
-    return_dic=True
-)
 """
 
 
 # coefficient_t_test: t-test for each regression coefficient
 """
+# VERBOSE
+tests = coefficient_t_test(
+    model=,
+    verbose=True,
+    return_dic=True,
+    simple=False
+)
+
 # NO VERBOSE
 tests = coefficient_t_test(
     model=,
@@ -124,14 +132,6 @@ for term, test in tests.items():
         f"test_statistic = {test['test_statistic']}",
         f"p_value = {test['p_value']}"
     )
-
-# VERBOSE
-tests = coefficient_t_test(
-    model=,
-    verbose=True,
-    return_dic=True,
-    simple=False
-)
 """
 
 
@@ -146,6 +146,15 @@ plot_residual_diagnostics(
 
 # cooks_distance: Standardised residuals and Cook’s distances for all observations
 """
+# VERBOSE
+diagnostics = cooks_distance(
+    model=,
+    data=,
+    return_data=True,
+    plot=False,
+    verbose=True
+)
+
 # NO VERBOSE
 diagnostics = cooks_distance(
     model=,
@@ -155,13 +164,4 @@ diagnostics = cooks_distance(
     verbose=False
 )
 print(diagnostics.to_string())
-
-# VERBOSE
-diagnostics = cooks_distance(
-    model=,
-    data=,
-    return_data=True,
-    plot=False,
-    verbose=True
-)
 """

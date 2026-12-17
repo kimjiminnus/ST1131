@@ -27,6 +27,14 @@ from ch6_sampling_distributions import (
 
 # sampling_dist_mean: Mean, variance and standard deviation of the sample mean
 """
+# VERBOSE
+sampling = sampling_dist_mean(
+    mu=,
+    sigma=,
+    n=,
+    verbose=True
+)
+
 # NO VERBOSE
 sampling = sampling_dist_mean(
     mu=,
@@ -38,20 +46,19 @@ print(
     f"mean = {sampling['mean']}",
     f"variance = {sampling['variance']}",
     f"sd = {sampling['sd']}"
-)
-
-# VERBOSE
-sampling = sampling_dist_mean(
-    mu=,
-    sigma=,
-    n=,
-    verbose=True
 )
 """
 
 
 # sampling_dist_proportion: Mean, variance and standard deviation of the sample proportion
 """
+# VERBOSE
+sampling = sampling_dist_proportion(
+    p=,
+    n=,
+    verbose=True
+)
+
 # NO VERBOSE
 sampling = sampling_dist_proportion(
     p=,
@@ -63,18 +70,18 @@ print(
     f"variance = {sampling['variance']}",
     f"sd = {sampling['sd']}"
 )
-
-# VERBOSE
-sampling = sampling_dist_proportion(
-    p=,
-    n=,
-    verbose=True
-)
 """
 
 
 # normal_approximation: Check whether n p(1 − p) ≥ 5
 """
+# VERBOSE
+valid = normal_approximation(
+    p=,
+    n=,
+    verbose=True
+)
+
 # NO VERBOSE
 valid = normal_approximation(
     p=,
@@ -82,13 +89,6 @@ valid = normal_approximation(
     verbose=False
 )
 print(f"valid = {valid}")
-
-# VERBOSE
-valid = normal_approximation(
-    p=,
-    n=,
-    verbose=True
-)
 """
 
 

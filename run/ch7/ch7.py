@@ -26,6 +26,15 @@ from ch7_confidence_intervals import (
 
 # mean_ci: Confidence interval for the population mean
 """
+# VERBOSE
+interval = mean_ci(
+    x_bar=,
+    sample_std=,
+    n=,
+    confidence_level=0.95,
+    verbose=True
+)
+
 # NO VERBOSE
 interval = mean_ci(
     x_bar=,
@@ -41,20 +50,19 @@ print(
     f"confidence_interval = {interval['confidence_interval']}",
     f"width = {interval['width']}"
 )
-
-# VERBOSE
-interval = mean_ci(
-    x_bar=,
-    sample_std=,
-    n=,
-    confidence_level=0.95,
-    verbose=True
-)
 """
 
 
 # proportion_ci: Confidence interval for the population proportion
 """
+# VERBOSE
+interval = proportion_ci(
+    p_hat=,
+    n=,
+    confidence_level=0.95,
+    verbose=True
+)
+
 # NO VERBOSE
 interval = proportion_ci(
     p_hat=,
@@ -69,14 +77,6 @@ print(
     f"margin_of_error = {interval['margin_of_error']}",
     f"confidence_interval = {interval['confidence_interval']}",
     f"width = {interval['width']}"
-)
-
-# VERBOSE
-interval = proportion_ci(
-    p_hat=,
-    n=,
-    confidence_level=0.95,
-    verbose=True
 )
 """
 
