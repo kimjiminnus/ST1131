@@ -4,8 +4,6 @@ A collection of Python helper functions designed to simplify the coding-intensiv
 
 This guide assumes you understand the ST1131 concepts covered in each chapter and are familiar with Python, NumPy, pandas and scikit-learn.
 
-# Chapters Included
-
 | Chapter | Demo | Templates |
 |---|---|---|
 | [6 · Sampling distributions](ch6_sampling_distributions/README.md) | [View](run/ch6/demo.ipynb) | [Open](run/ch6/template.ipynb) |

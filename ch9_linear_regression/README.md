@@ -44,13 +44,7 @@ multiple = lr.fit_ols(
 )
 ```
 
-| Retrieve | Python |
-|---|---|
-| Estimated intercept and slopes | `model.params` |
-| Fitted values Ŷ and raw residuals Y − Ŷ | `model.fittedvalues`, `model.resid` |
-| Coefficient of determination R² | `model.rsquared` |
-| Adjusted R² for the multiple LR model | `multiple.rsquared_adj` |
-| Residual standard error for the multiple LR model | `multiple.mse_resid ** 0.5` |
+Access fitted values and raw residuals using `model.fittedvalues` and `model.resid`, respectively.
 
 ## Quick reference for `predictors`
 
