@@ -1,4 +1,4 @@
-# OVERVIEW
+# Overview
 
 This codebase provides helper functions to simplify the many new functions you will need to learn for the coding-intensive 2nd part of ST1131.
 
