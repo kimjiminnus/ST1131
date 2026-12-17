@@ -61,6 +61,7 @@ python -m pip install -r requirements.txt
 
 - Templates use `verbose=True` where supported. Changing it to `False` does not affect the returned values.
 - `return_summary` is exclusive to `fit_ols()` in Chapter 9.
+- The templates list dictionary keys below each applicable call. Use the variable name and key shown, such as `test["p-value"]`. For nested dictionaries, replace `term` with a coefficient name, such as `"Intercept"`.
 
 ## Final remarks
 
