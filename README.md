@@ -19,6 +19,18 @@ Have fun with this class lol
 | [8 · Hypothesis testing](ch8_hypothesis_testing/README.md) | `one_sample_t_test` | t statistic, p-value, degrees of freedom and confidence interval |
 | [9 · Linear regression](ch9_linear_regression/README.md) | `fit_ols` | Fitted equation, coefficient estimates and tests, residual standard error, degrees of freedom, R², adjusted R² and F-test |
 
+## Project setup and dependencies
+
+The helpers were tested with Python 3.11.4. From the `ST1131` project root, activate your virtual environment and install the packages in [requirements.txt](requirements.txt).
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+- For Jupyter, select the kernel that uses the same virtual environment.
+- Keep the project folders together. Chapters 6 and 8 import helper functions from Chapter 7.
+- Check the statistical assumptions for your data before interpreting the results.
+
 ## Getting started
 
 The run/ directory helps you get straight to function implementation.
@@ -105,15 +117,3 @@ For a list of predictors, access the slope for study hours with `coefficients["h
 - If you transform the response, predictions and confidence limits stay on the transformed scale.
 
 For `cooks_distance()`, keep each observation’s original unique index. You can reorder rows after fitting, but avoid `reset_index(drop=True)` after sorting or filtering.
-
-## Project setup and dependencies
-
-The helpers were tested with Python 3.11.4. From the `ST1131` project root, activate your virtual environment and install the packages in [requirements.txt](requirements.txt).
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-- For Jupyter, select the kernel that uses the same virtual environment.
-- Keep the project folders together. Chapters 6 and 8 import helper functions from Chapter 7.
-- Check the statistical assumptions for your data before interpreting the results.
