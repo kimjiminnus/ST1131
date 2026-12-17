@@ -52,14 +52,16 @@ python -m pip install -r requirements.txt
 
 ## Printing and saving results
 
-Assign the return value to a variable to reuse it. The `# VERBOSE` template prints results automatically. The `# NO VERBOSE` template uses `print()` so you can choose which values to display.
-
-| Setting | Effect |
+| Parameter | Description |
 |---|---|
-| `verbose=True` (default where supported) | Print results and return the usual values. |
-| `verbose=False` | Suppress printing and return the same values. |
-| `return_summary=False` (default for `fit_ols`) | Return the fitted model alone. |
-| `return_summary=True` | Return the fitted model and summary dictionaries. Printing still depends on `verbose`. |
+| `verbose=True` (default) | Automatically prints all results. |
+| `verbose=False` | Suppresses automatic printing. |
+| `return_summary=False` (default) | Returns only the fitted model. |
+| `return_summary=True` | Returns the fitted model and summary dictionaries. |
+
+- Both `verbose` settings return the same values.
+- `return_summary` is exclusive to `fit_ols()` in Chapter 9.
+- Refer to the templates for examples of saving and printing individual results.
 
 ## Final remarks
 
