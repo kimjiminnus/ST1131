@@ -33,26 +33,16 @@ python -m pip install -r requirements.txt
 
 ## Getting started
 
-The run/ directory helps you get straight to function implementation.
+Each chapter in `run/` includes a template notebook and a demo with saved outputs. To rerun a demo, update the CSV path in the second cell to match your dataset location.
 
-Each subdirectory contains a python file and a Jupyter Notebook which have imported the chapter’s functions and includes a template for each one.
-
-| Chapter | Python | Jupyter Notebook |
+| Chapter | Templates | Demo |
 |---|---|---|
-| 6 · Sampling distributions | [ch6.py](run/ch6/ch6.py) | [ch6.ipynb](run/ch6/ch6.ipynb) |
-| 7 · Confidence intervals | [ch7.py](run/ch7/ch7.py) | [ch7.ipynb](run/ch7/ch7.ipynb) |
-| 8 · Hypothesis testing | [ch8.py](run/ch8/ch8.py) | [ch8.ipynb](run/ch8/ch8.ipynb) |
-| 9 · Linear regression | [ch9.py](run/ch9/ch9.py) | [ch9.ipynb](run/ch9/ch9.ipynb) |
+| 6 · Sampling distributions | [ch6.ipynb](run/ch6/ch6.ipynb) | [demo.ipynb](run/ch6/demo.ipynb) |
+| 7 · Confidence intervals | [ch7.ipynb](run/ch7/ch7.ipynb) | [demo.ipynb](run/ch7/demo.ipynb) |
+| 8 · Hypothesis testing | [ch8.ipynb](run/ch8/ch8.ipynb) | [demo.ipynb](run/ch8/demo.ipynb) |
+| 9 · Linear regression | [ch9.ipynb](run/ch9/ch9.ipynb) | [demo.ipynb](run/ch9/demo.ipynb) |
 
-### Python (`.py`)
-
-1. Find the function by name, and choose `# VERBOSE` or `# NO VERBOSE` if applicable.
-2. Copy the chosen code to the end of the script, outside the triple quotes (`"""`).
-3. Replace each `...` with your input and run the script.
-4. It is recommended to collapse all blocks of unused code.
-5. All return values have been stated for your convenience.
-
-### Jupyter Notebook (`.ipynb`)
+### Using the templates
 
 1. Run the first two cells to import the libraries and chapter functions.
 2. Find the function’s cell. If it has two versions, copy the one you want into a new code cell.
@@ -69,17 +59,17 @@ ST1131/
 ├── ch9_linear_regression/
 └── run/
     ├── ch6/
-    │   ├── ch6.py
-    │   └── ch6.ipynb
+    │   ├── ch6.ipynb
+    │   └── demo.ipynb
     ├── ch7/
-    │   ├── ch7.py
-    │   └── ch7.ipynb
+    │   ├── ch7.ipynb
+    │   └── demo.ipynb
     ├── ch8/
-    │   ├── ch8.py
-    │   └── ch8.ipynb
+    │   ├── ch8.ipynb
+    │   └── demo.ipynb
     └── ch9/
-        ├── ch9.py
-        └── ch9.ipynb
+        ├── ch9.ipynb
+        └── demo.ipynb
 ```
 
 ## Printing and saving results
