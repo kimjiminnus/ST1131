@@ -12,12 +12,12 @@ Have fun with this class lol
 
 # Chapters Included
 
-| Chapter | Example function | What it prints |
+| Chapter | Templates | Demo |
 |---|---|---|
-| [6 · Sampling distributions](ch6_sampling_distributions/README.md) | `sampling_dist_mean` | Mean, variance and standard deviation of X̄ |
-| [7 · Confidence intervals](ch7_confidence_intervals/README.md) | `mean_ci` | Point estimate, multiplier, standard error, margin of error, confidence interval and width |
-| [8 · Hypothesis testing](ch8_hypothesis_testing/README.md) | `one_sample_t_test` | t statistic, p-value, degrees of freedom and confidence interval |
-| [9 · Linear regression](ch9_linear_regression/README.md) | `fit_ols` | Fitted equation, coefficient estimates and tests, residual standard error, degrees of freedom, R², adjusted R² and F-test |
+| [6 · Sampling distributions](ch6_sampling_distributions/README.md) | [Template](run/ch6/template.ipynb) | [Demo](run/ch6/demo.ipynb) |
+| [7 · Confidence intervals](ch7_confidence_intervals/README.md) | [Template](run/ch7/template.ipynb) | [Demo](run/ch7/demo.ipynb) |
+| [8 · Hypothesis testing](ch8_hypothesis_testing/README.md) | [Template](run/ch8/template.ipynb) | [Demo](run/ch8/demo.ipynb) |
+| [9 · Linear regression](ch9_linear_regression/README.md) | [Template](run/ch9/template.ipynb) | [Demo](run/ch9/demo.ipynb) |
 
 ## Project setup and dependencies
 
@@ -34,13 +34,6 @@ python -m pip install -r requirements.txt
 ## Getting started
 
 Each chapter in `run/` includes a template notebook and a demo with saved outputs. To rerun a demo, update the CSV path in the second cell to match your dataset location.
-
-| Chapter | Templates | Demo |
-|---|---|---|
-| 6 · Sampling distributions | [ch6.ipynb](run/ch6/ch6.ipynb) | [demo.ipynb](run/ch6/demo.ipynb) |
-| 7 · Confidence intervals | [ch7.ipynb](run/ch7/ch7.ipynb) | [demo.ipynb](run/ch7/demo.ipynb) |
-| 8 · Hypothesis testing | [ch8.ipynb](run/ch8/ch8.ipynb) | [demo.ipynb](run/ch8/demo.ipynb) |
-| 9 · Linear regression | [ch9.ipynb](run/ch9/ch9.ipynb) | [demo.ipynb](run/ch9/demo.ipynb) |
 
 ### Using the templates
 
@@ -59,16 +52,16 @@ ST1131/
 ├── ch9_linear_regression/
 └── run/
     ├── ch6/
-    │   ├── ch6.ipynb
+    │   ├── template.ipynb
     │   └── demo.ipynb
     ├── ch7/
-    │   ├── ch7.ipynb
+    │   ├── template.ipynb
     │   └── demo.ipynb
     ├── ch8/
-    │   ├── ch8.ipynb
+    │   ├── template.ipynb
     │   └── demo.ipynb
     └── ch9/
-        ├── ch9.ipynb
+        ├── template.ipynb
         └── demo.ipynb
 ```
 
