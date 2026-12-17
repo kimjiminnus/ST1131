@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# macOS
+.DS_Store
