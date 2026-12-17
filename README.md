@@ -59,9 +59,8 @@ python -m pip install -r requirements.txt
 | `return_summary=False` (default) | Returns only the fitted model. |
 | `return_summary=True` | Returns the fitted model and summary dictionaries. |
 
-- Both `verbose` settings return the same values.
+- Templates use `verbose=True` where supported. Changing it to `False` does not affect the returned values.
 - `return_summary` is exclusive to `fit_ols()` in Chapter 9.
-- Refer to the templates for examples of saving and printing individual results.
 
 ## Final remarks
 
