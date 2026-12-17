@@ -11,7 +11,7 @@ This guide assumes you understand the ST1131 concepts covered in each chapter an
 | [8 · Hypothesis testing](ch8_hypothesis_testing/README.md) | [View](run/ch8/demo.ipynb) | [Open](run/ch8/template.ipynb) |
 | [9 · Linear regression](ch9_linear_regression/README.md) | [View](run/ch9/demo.ipynb) | [Open](run/ch9/template.ipynb) |
 
-- **Chapter** — View function documentation.
+- **Chapter** — **Please read the individual chapter READMEs** for important notices and full function documentation.
 - **Demo** — View worked examples and outputs. Update the CSV path to rerun locally.
 - **Templates** — Choose a function and replace `...` with your inputs.
 
