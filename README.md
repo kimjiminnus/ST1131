@@ -36,7 +36,7 @@ Each subdirectory contains a python file and a Jupyter Notebook which have impor
 
 1. Find the function by name, and choose `# VERBOSE` or `# NO VERBOSE` if applicable.
 2. Copy the chosen code to the end of the script, outside the triple quotes (`"""`).
-3. Fill in the blank inputs and run the script.
+3. Replace each `...` with your input and run the script.
 4. It is recommended to collapse all blocks of unused code.
 5. All return values have been stated for your convenience.
 

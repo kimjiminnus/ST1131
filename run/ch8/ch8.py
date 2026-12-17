@@ -27,15 +27,15 @@ from ch8_hypothesis_testing import (
     paired_t_test,
 )
 
-# Copy a template out of its triple quotes, fill in the blanks and use one version.
+# Copy a template out of its triple quotes, replace each ... with your input and use one version.
 
 # one_proportion_z_test: Standard error, z statistic and p-value for a population proportion
 """
 # VERBOSE
 test = one_proportion_z_test(
-    p_hat=,
-    p_0=,
-    n=,
+    p_hat=...,
+    p_0=...,
+    n=...,
     alternative="two-sided",
     standard_error=None,
     verbose=True
@@ -43,9 +43,9 @@ test = one_proportion_z_test(
 
 # NO VERBOSE
 test = one_proportion_z_test(
-    p_hat=,
-    p_0=,
-    n=,
+    p_hat=...,
+    p_0=...,
+    n=...,
     alternative="two-sided",
     standard_error=None,
     verbose=False
@@ -62,8 +62,8 @@ print(
 """
 # VERBOSE
 test = one_sample_t_test(
-    data=,
-    mu_0=,
+    data=...,
+    mu_0=...,
     alternative="two-sided",
     confidence_level=0.95,
     axis=0,
@@ -72,8 +72,8 @@ test = one_sample_t_test(
 
 # NO VERBOSE
 test = one_sample_t_test(
-    data=,
-    mu_0=,
+    data=...,
+    mu_0=...,
     alternative="two-sided",
     confidence_level=0.95,
     axis=0,
@@ -92,10 +92,10 @@ print(
 """
 # VERBOSE
 test = one_sample_t_test_from_stats(
-    x_bar=,
-    mu_0=,
-    n=,
-    sample_std=,
+    x_bar=...,
+    mu_0=...,
+    n=...,
+    sample_std=...,
     alternative="two-sided",
     confidence_level=0.95,
     standard_error=None,
@@ -105,10 +105,10 @@ test = one_sample_t_test_from_stats(
 
 # NO VERBOSE
 test = one_sample_t_test_from_stats(
-    x_bar=,
-    mu_0=,
-    n=,
-    sample_std=,
+    x_bar=...,
+    mu_0=...,
+    n=...,
+    sample_std=...,
     alternative="two-sided",
     confidence_level=0.95,
     standard_error=None,
@@ -127,8 +127,8 @@ print(
 # equal_variance_test: Levene’s test for equal variances
 """
 variance_p = equal_variance_test(
-    sample_1=,
-    sample_2=
+    sample_1=...,
+    sample_2=...
 )
 print(f"variance_p = {variance_p}")
 """
@@ -138,8 +138,8 @@ print(f"variance_p = {variance_p}")
 """
 # VERBOSE
 test = independent_t_test(
-    sample_1=,
-    sample_2=,
+    sample_1=...,
+    sample_2=...,
     alternative="two-sided",
     confidence_level=0.95,
     levene_alpha=0.05,
@@ -148,8 +148,8 @@ test = independent_t_test(
 
 # NO VERBOSE
 test = independent_t_test(
-    sample_1=,
-    sample_2=,
+    sample_1=...,
+    sample_2=...,
     alternative="two-sided",
     confidence_level=0.95,
     levene_alpha=0.05,
@@ -168,8 +168,8 @@ print(
 """
 # VERBOSE
 test = paired_t_test(
-    sample_1=,
-    sample_2=,
+    sample_1=...,
+    sample_2=...,
     alternative="two-sided",
     confidence_level=0.95,
     verbose=True
@@ -177,8 +177,8 @@ test = paired_t_test(
 
 # NO VERBOSE
 test = paired_t_test(
-    sample_1=,
-    sample_2=,
+    sample_1=...,
+    sample_2=...,
     alternative="two-sided",
     confidence_level=0.95,
     verbose=False
@@ -195,7 +195,7 @@ print(
 # qq_plot: Normal QQ plot
 """
 qq_plot(
-    data=
+    data=...
 )
 """
 
@@ -204,14 +204,14 @@ qq_plot(
 """
 # VERBOSE
 test = shapiro_wilk_test(
-    data=,
+    data=...,
     alpha=0.05,
     verbose=True
 )
 
 # NO VERBOSE
 test = shapiro_wilk_test(
-    data=,
+    data=...,
     alpha=0.05,
     verbose=False
 )
@@ -225,9 +225,9 @@ print(
 # proportion_test_statistic: z statistic for a population proportion
 """
 z = proportion_test_statistic(
-    p_hat=,
-    p_0=,
-    n=,
+    p_hat=...,
+    p_0=...,
+    n=...,
     standard_error=None
 )
 print(f"z = {z}")
@@ -237,7 +237,7 @@ print(f"z = {z}")
 # proportion_p_value: p-value for a z statistic
 """
 p_value = proportion_p_value(
-    test_statistic=,
+    test_statistic=...,
     alternative="two-sided"
 )
 print(f"p_value = {p_value}")
@@ -247,10 +247,10 @@ print(f"p_value = {p_value}")
 # mean_test_statistic: t statistic for a population mean
 """
 t = mean_test_statistic(
-    x_bar=,
-    mu_0=,
-    n=,
-    sample_std=,
+    x_bar=...,
+    mu_0=...,
+    n=...,
+    sample_std=...,
     standard_error=None
 )
 print(f"t = {t}")
@@ -260,8 +260,8 @@ print(f"t = {t}")
 # mean_p_value: p-value for a t statistic
 """
 p_value = mean_p_value(
-    test_statistic=,
-    n=,
+    test_statistic=...,
+    n=...,
     alternative="two-sided"
 )
 print(f"p_value = {p_value}")
@@ -272,19 +272,19 @@ print(f"p_value = {p_value}")
 """
 # VERBOSE
 p_value = classify_test_error(
-    sample=,
-    mu_0=,
+    sample=...,
+    mu_0=...,
     alpha=0.05,
-    null_is_true=,
+    null_is_true=...,
     verbose=True
 )
 
 # NO VERBOSE
 p_value = classify_test_error(
-    sample=,
-    mu_0=,
+    sample=...,
+    mu_0=...,
     alpha=0.05,
-    null_is_true=,
+    null_is_true=...,
     verbose=False
 )
 print(f"p_value = {p_value}")

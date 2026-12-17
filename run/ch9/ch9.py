@@ -21,24 +21,24 @@ from ch9_linear_regression import (
     fit_ols,
 )
 
-# Copy a template out of its triple quotes, fill in the blanks and use one version.
+# Copy a template out of its triple quotes, replace each ... with your input and use one version.
 
 # fit_ols: Fit a least squares regression. Use a list of names even for one predictor
 """
 # VERBOSE
 model, coefficients, residuals, statistics = fit_ols(
-    predictors=[],
-    response=,
-    data=,
+    predictors=[...],
+    response=...,
+    data=...,
     verbose=True,
     return_summary=True
 )
 
 # NO VERBOSE
 model, coefficients, residuals, statistics = fit_ols(
-    predictors=[],
-    response=,
-    data=,
+    predictors=[...],
+    response=...,
+    data=...,
     verbose=False,
     return_summary=True
 )
@@ -67,7 +67,7 @@ print(
 # coefficient_ci: Confidence intervals for regression coefficients
 """
 intervals = coefficient_ci(
-    model=,
+    model=...,
     confidence_level=0.95
 )
 print(intervals.to_string())
@@ -77,8 +77,8 @@ print(intervals.to_string())
 # predict_mean: Estimated mean response and confidence interval. Supply a dictionary of column names and lists
 """
 predictions = predict_mean(
-    model=,
-    new_data=,
+    model=...,
+    new_data=...,
     confidence_level=0.95
 )
 print(predictions.to_string())
@@ -89,14 +89,14 @@ print(predictions.to_string())
 """
 # VERBOSE
 test = overall_f_test(
-    model=,
+    model=...,
     verbose=True,
     return_dic=True
 )
 
 # NO VERBOSE
 test = overall_f_test(
-    model=,
+    model=...,
     verbose=False,
     return_dic=True
 )
@@ -113,7 +113,7 @@ print(
 """
 # VERBOSE
 tests = coefficient_t_test(
-    model=,
+    model=...,
     verbose=True,
     return_dic=True,
     simple=False
@@ -121,7 +121,7 @@ tests = coefficient_t_test(
 
 # NO VERBOSE
 tests = coefficient_t_test(
-    model=,
+    model=...,
     verbose=False,
     return_dic=True,
     simple=False
@@ -138,7 +138,7 @@ for term, test in tests.items():
 # plot_residual_diagnostics: Check regression assumptions using residual plots
 """
 plot_residual_diagnostics(
-    model=,
+    model=...,
     data=None
 )
 """
@@ -148,8 +148,8 @@ plot_residual_diagnostics(
 """
 # VERBOSE
 diagnostics = cooks_distance(
-    model=,
-    data=,
+    model=...,
+    data=...,
     return_data=True,
     plot=False,
     verbose=True
@@ -157,8 +157,8 @@ diagnostics = cooks_distance(
 
 # NO VERBOSE
 diagnostics = cooks_distance(
-    model=,
-    data=,
+    model=...,
+    data=...,
     return_data=True,
     plot=False,
     verbose=False
