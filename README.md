@@ -1,12 +1,11 @@
 # ST1131 · Introduction to Statistics and Statistical Computing
 
-A collection of Python helper functions designed to simplify the coding-intensive second half of ST1131.
+A collection of Python helper functions designed to simplify confidence intervals, hypothesis testing and linear regression in ST1131 Chapters 7–9.
 
 This guide assumes you understand the ST1131 concepts covered in each chapter and are familiar with Python, NumPy, pandas and scikit-learn.
 
 | Chapter | Demo | Templates |
 |---|---|---|
-| [6 · Sampling distributions](ch6_sampling_distributions/README.md) | [View](run/ch6/demo.ipynb) | [Open](run/ch6/template.ipynb) |
 | [7 · Confidence intervals](ch7_confidence_intervals/README.md) | [View](run/ch7/demo.ipynb) | [Open](run/ch7/template.ipynb) |
 | [8 · Hypothesis testing](ch8_hypothesis_testing/README.md) | [View](run/ch8/demo.ipynb) | [Open](run/ch8/template.ipynb) |
 | [9 · Linear regression](ch9_linear_regression/README.md) | [View](run/ch9/demo.ipynb) | [Open](run/ch9/template.ipynb) |
@@ -21,14 +20,10 @@ This guide assumes you understand the ST1131 concepts covered in each chapter an
 ```text
 ST1131/
 ├── README.md
-├── ch6_sampling_distributions/
 ├── ch7_confidence_intervals/
 ├── ch8_hypothesis_testing/
 ├── ch9_linear_regression/
 └── run/
-    ├── ch6/
-    │   ├── demo.ipynb
-    │   └── template.ipynb
     ├── ch7/
     │   ├── demo.ipynb
     │   └── template.ipynb
