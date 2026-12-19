@@ -5,6 +5,10 @@
 > - If you transform the response, predictions and confidence limits stay on the transformed scale.
 > - For `cooks_distance()`, keep each observation’s original unique index. You can reorder rows after fitting, but avoid `reset_index(drop=True)` after sorting or filtering.
 
+```python
+import ch9_linear_regression as lr
+```
+
 | Task | Function |
 |---|---|
 | Fit a model by ordinary least squares (OLS) | `fit_ols` |
@@ -14,10 +18,6 @@
 | Significance of individual coefficients | `coefficient_t_test` |
 | Check model assumptions | `plot_residual_diagnostics` |
 | Identify outliers and influential points | `cooks_distance` |
-
-```python
-import ch9_linear_regression as lr
-```
 
 ## Fit a model
 

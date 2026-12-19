@@ -5,6 +5,10 @@
 > - For paired samples, keep each pair in the same position in both samples. The function calculates `sample_1 - sample_2` for each pair.
 > - `one_sample_t_test_from_stats()` always returns a two-sided confidence interval, even for a one-sided test.
 
+```python
+import ch8_hypothesis_testing as ht
+```
+
 | Test | Function |
 |---|---|
 | Population proportion p | `one_proportion_z_test` |
@@ -14,10 +18,6 @@
 | Two dependent samples | `paired_t_test` |
 | Equal variances | `equal_variance_test` |
 | Normality | `qq_plot`, `shapiro_wilk_test` |
-
-```python
-import ch8_hypothesis_testing as ht
-```
 
 ## Population proportion
 
