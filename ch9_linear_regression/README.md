@@ -23,7 +23,7 @@ import ch9_linear_regression as lr
 
 ## Fit a model
 
-`fit_ols` prints results and returns the fitted model. Set `verbose=False` to suppress printing. With `return_summary=True`, unpack simple LR as `model, b0, b1, residuals, statistics` and multiple LR as `multiple, coefficients, residuals, statistics`. Use `predictors=[]` for the intercept-only model.
+`fit_ols` prints results and returns the fitted model. With `return_summary=True`, unpack simple LR as `model, b0, b1, residuals, statistics` and multiple LR as `multiple, coefficients, residuals, statistics`.
 
 ```python
 # Simple linear regression (SLR)
@@ -61,9 +61,7 @@ In `lr.fit_ols()`, `X1` and `X2` are numerical, `X3` is coded 0 or 1, and `X4` a
 | Numerical and categorical variables | `["X1", "C(X4)"]` |
 | No intercept | `"X1 - 1"` |
 
-### Interaction terms
-
-| Terms included | `predictors` input |
+| Interaction terms | `predictors` input |
 |---|---|
 | Interaction only | `"X1:X2"` |
 | Both numerical variables and their interaction | `"X1 * X2"` |
@@ -71,18 +69,16 @@ In `lr.fit_ols()`, `X1` and `X2` are numerical, `X3` is coded 0 or 1, and `X4` a
 | Two categorical variables and their interaction | `"C(X4) * C(X5)"` |
 | Transformed variable, indicators and their interaction | `"np.log(X1) * C(X4)"` |
 
-### Transformations and higher order terms
+| Higher order terms for the explanatory variable | `predictors` input |
+|---|---|
+| Quadratic model | `["X1", "I(X1**2)"]` |
+| Cubic model | `["X1", "I(X1**2)", "I(X1**3)"]` |
 
 | Transformation of the response variable | `response` input |
 |---|---|
 | Natural logarithm | `"np.log(y)"` |
 | Square root | `"np.sqrt(y)"` |
 | Reciprocal | `"I(1 / y)"` |
-
-| Higher order terms for the explanatory variable | `predictors` input |
-|---|---|
-| Quadratic model | `["X1", "I(X1**2)"]` |
-| Cubic model | `["X1", "I(X1**2)", "I(X1**3)"]` |
 
 ## Confidence intervals and mean response
 
@@ -119,7 +115,7 @@ lr.coefficient_t_test(
 )
 ```
 
-Both functions print results. Set `return_dic=True` to also return a dictionary. Use `verbose=False` to suppress printing. Replace `multiple` with `model` for simple LR and select a coefficient in that model.
+Set `return_dic=True` to also return a dictionary. Replace `multiple` with `model` for simple LR and select a coefficient in that model.
 
 ## Regression diagnostics
 

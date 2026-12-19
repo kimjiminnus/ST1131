@@ -15,10 +15,6 @@ import ch7_confidence_intervals as ci
 
 Check for random sampling or randomisation. The functions leave the assumptions to you.
 
-Set `verbose=False` to suppress printing.
-
-Both functions print results and return a dictionary.
-
 - **Proportion** — check n p̂(1 − p̂) ≥ 5.
 - **Mean** — check for an approximately normal or symmetric distribution, especially for small n. Use the sample standard deviation s.
 

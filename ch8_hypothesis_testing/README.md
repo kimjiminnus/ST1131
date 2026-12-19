@@ -19,10 +19,6 @@
 import ch8_hypothesis_testing as ht
 ```
 
-The z-test and t-tests print results and return dictionaries.
-
-Use `verbose=False` to suppress printing.
-
 ## Population proportion
 
 Check random sampling or randomisation and **n p₀(1 − p₀) ≥ 5**. Use p₀ from H₀ for the check.
