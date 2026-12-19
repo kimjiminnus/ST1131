@@ -16,8 +16,6 @@
 | Identify outliers and influential points | `cooks_distance` |
 
 ```python
-from pathlib import Path
-import pandas as pd
 import ch9_linear_regression as lr
 ```
 
