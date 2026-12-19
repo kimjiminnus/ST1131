@@ -11,7 +11,7 @@ This guide assumes you understand the ST1131 concepts covered in each chapter an
 | [9 · Linear regression](ch9_linear_regression/README.md) | [View](run/ch9/demo.ipynb) | [Open](run/ch9/template.ipynb) |
 
 - **Chapter** — **Please read the individual chapter READMEs** for important notices and full function documentation.
-- **Demo** — View worked examples and outputs. Update the CSV path to rerun locally.
+- **Demo** — View worked examples and outputs for selected functions.
 - **Templates** — Choose a function and replace `...` with your inputs.
 
 <details>
