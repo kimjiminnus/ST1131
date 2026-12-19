@@ -1,8 +1,8 @@
 # ST1131 · Introduction to Statistics and Statistical Computing
 
-A collection of Python helper functions designed to simplify confidence intervals, hypothesis testing and linear regression in ST1131 Chapters 7–9.
+A collection of Python helper functions to simplify the coding-intensive second half of ST1131.
 
-This guide assumes you understand the ST1131 concepts covered in each chapter and are familiar with Python, NumPy, pandas and scikit-learn.
+Familiarity with Python and the relevant statistical concepts is assumed.
 
 | Chapter | Demo | Templates |
 |---|---|---|
